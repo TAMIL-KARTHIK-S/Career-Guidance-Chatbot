@@ -1,0 +1,27 @@
+DATABASE : bit_hack
+TABLES : users, students
+users : CREATE TABLE users (
+        id INT NOT NULL AUTO_INCREMENT,
+        email VARCHAR(100) NOT NULL UNIQUE,
+        password_hash VARCHAR(100) NOT NULL,
+        PRIMARY KEY (id) );
+
+students : CREATE TABLE students (
+         id INT NOT NULL AUTO_INCREMENT,
+         name VARCHAR(50),
+         email VARCHAR(50),
+         highest_qualification VARCHAR(50),
+         field_of_study VARCHAR(50),
+         known_skills VARCHAR(100),
+         career_interests VARCHAR(100),
+         expected_salary VARCHAR(50),
+         preferred_job_location VARCHAR(50),
+         strengths VARCHAR(100),
+         long_term_goals VARCHAR(100),
+         user_id INT NOT NULL,
+    
+         PRIMARY KEY (id),
+         FOREIGN KEY (user_id) REFERENCES users(id)
+             ON DELETE CASCADE
+             ON UPDATE CASCADE
+     );

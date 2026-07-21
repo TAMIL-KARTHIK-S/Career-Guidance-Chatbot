@@ -1,0 +1,112 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('https://www.toptal.com/designers/subtlepatterns/uploads/double-bubble-outline.png'); /* Textured white background */
+    background-color: #f5f5f5;
+    color: black;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    color: white;
+    z-index: 1000;  /* Ensures navbar stays above other elements */
+}
+
+.nav-left {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+.nav-right a {
+    color: #91e7b5;
+    text-decoration: none;
+    font-size: 18px;
+    margin-right: 50px;
+}
+
+.nav-right a:hover {
+    color: #fff;
+}
+
+/* Container Wrapper */
+.container-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;  /* Increased spacing between containers */
+    padding: 120px 10%;
+    margin-top: 60px;
+}
+
+/* Individual Container */
+.container {
+    background: #a5b1bd; /* Light blue-gray color to stand out */
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Heading always visible */
+.container h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333; /* Darker text for contrast */
+}
+
+/* Icon Styles */
+.container img {
+    width: 80px;  /* Adjust icon size */
+    height: 80px;
+    margin-top: 15px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Content hidden by default */
+.container p {
+    margin-top: 10px;
+    font-size: 16px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    color: #444;
+    text-decoration: none;
+}
+
+/* Hover Effect - Hide Icon & Show Content */
+.container:hover img {
+    opacity: 0;  /* Hide the icon */
+    visibility: hidden;
+}
+
+.container:hover p {
+    opacity: 1;
+    visibility: visible;
+    text-decoration: none;
+}
+
+/* Hover effect */
+.container:hover {
+    transform: scale(1.05);
+    background: #c9d9e8; /* Slightly brighter shade on hover */
+}
+
+.container p{
+    text-align: left;
+}
